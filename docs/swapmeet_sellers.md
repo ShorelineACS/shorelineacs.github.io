@@ -54,7 +54,9 @@ hide:
 
     Seller setup begins at 8:45 AM. Tables must be cleared by 3:30 PM.
 
-    _Other setup instructions to come._
+   
+    A small hand cart will be available to help you load and unload.  There is a small load zone on the west side of the building (along Midvale Ave N) that may or may not be available. Otherwise, loading can take place from the upper or lower level of the parking garage.  You are also welcome to park there for the day.
+    
 
 -   **Accepting Payments**
 
@@ -71,4 +73,3 @@ hide:
 !!! success "Donate to Shoreline ACS"
     Don't want to run a table? Bring your extra ham gear or electronics and donate it on-site to Shoreline ACS, a 501(c)(3) nonprofit. Donations are tax deductible.
 
-    A small hand cart will be available to help you load and unload.  There is a small load zone on the west side of the building (along Midvale Ave N) that may or may not be available. Otherwise, loading can take place from the upper or lower level of the parking garage.  You are also welcome to park there for the day.
